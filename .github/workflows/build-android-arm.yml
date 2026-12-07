@@ -69,6 +69,7 @@ jobs:
             -DCMAKE_INSTALL_PREFIX="$GITHUB_WORKSPACE/output" \
             -DCMAKE_TOOLCHAIN_FILE="$NDK/build/cmake/android.toolchain.cmake" \
             -DANDROID_ABI=armeabi-v7a \
+            -DCPU=armv7a \
             -DANDROID_PLATFORM=android-21 \
             -DANDROID_STL=c++_static \
             -DPACKAGE_ZIP=1
