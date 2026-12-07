@@ -29,6 +29,15 @@ jobs:
             pkg-config gawk gperf bison flex \
             zip unzip curl
 
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Install Android NDK
         run: |
           sdkmanager "ndk;21.4.7075529"
